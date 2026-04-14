@@ -2,7 +2,7 @@
 
 **Interactive time series forecasting with scenario modeling, seasonality decomposition, and plain-language insights.**
 
-> 🌐 **[Portfolio](https://tasmiaafroze.com/#projects)** · Built with Python, Prophet, Streamlit, and Plotly
+> 🎬 **[Watch Live Demo]https://www.loom.com/share/e86bfdc76e36449fb51497bc9d24c98c** 🌐 **[Portfolio](https://tasmiaafroze.com/#projects)** · Built with Python, Prophet, Streamlit, and Plotly
 
 ---
 
